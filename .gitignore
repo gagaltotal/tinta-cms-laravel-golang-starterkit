@@ -38,9 +38,8 @@
 Thumbs.db
 desktop.ini
 
-# Editor dan IDE. Catatan: `AGENTS.md`, `CLAUDE.md`, dan `.agents/` sengaja
+# Editor dan IDE. Catatan: `.agents/` sengaja.
 # tetap ikut version control karena berisi panduan pengembangan proyek.
-/.agents
 /.codex
 /.cursor
 /.fleet
