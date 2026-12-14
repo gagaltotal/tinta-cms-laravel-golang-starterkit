@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------------------
+# Tinta CMS - berkas dan folder yang tidak ikut version control
+# ---------------------------------------------------------------------------
+
+# Rahasia dan konfigurasi lokal. `.env.example` tetap ikut demi dokumentasi.
+.env
+.env.*
+!.env.example
+
+# Dependensi dan aset frontend hasil build.
+/node_modules
+/public/build
+/public/hot
+/bootstrap/ssr
+/vendor
+
+# Biner hasil kompilasi Go.
+/app
+/app.exe
+/tinta
+*.test
+*.out
+
+# Runtime Laravel Go (dibuat ulang saat aplikasi berjalan).
+/storage/framework/air
+/storage/framework/air-queue
+/storage/framework/cache
+/storage/framework/views
+/storage/framework/testing
+/tmp
+
+# Log dan berkas sementara.
+*.log
+*.tsbuildinfo
+
+# Sistem operasi.
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor dan IDE. Catatan: `AGENTS.md`, `CLAUDE.md`, dan `.agents/` sengaja
+# tetap ikut version control karena berisi panduan pengembangan proyek.
+/.agents
+/.codex
+/.cursor
+/.fleet
+/.idea
+/.nova
+/.vite
+/.vscode/*
+!/.vscode/extensions.json
+/.zed
+*.swp
+*.swo
+*~
+AGENTS.md
+CLAUDE.md

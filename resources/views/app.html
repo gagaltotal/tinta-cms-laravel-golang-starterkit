@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <meta name="csrf-token" content="{{csrfToken}}">
+        <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
+        <meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
+        <script nonce="{{cspNonce}}">
+            /* Apply the saved theme before the first paint, so the page never flashes the wrong colours. */
+            (function () {
+                try {
+                    var saved = localStorage.getItem('tinta-theme') || 'system';
+                    var dark = saved === 'dark' || (saved === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+                    var root = document.documentElement;
+                    root.classList.toggle('dark', dark);
+                    root.style.colorScheme = dark ? 'dark' : 'light';
+                } catch (_) {}
+            })();
+        </script>
+        {{viteReactRefresh}}
+        {{vite "resources/js/app.tsx" (print "resources/js/pages/" .Component ".tsx")}}
+        {{.Head}}
+    </head>
+    <body>
+        {{.Body}}
+    </body>
+</html>
