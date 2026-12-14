@@ -50,6 +50,20 @@ Beberapa prinsip yang dipegang di seluruh kode:
 - **Tidak ada HTML dari server.** Tulisan disimpan sebagai Markdown dan digambar di
   browser, sehingga jalur XSS lewat konten tertutup.
 
+## Tampilan UI
+
+![Screen Capture](https://raw.githubusercontent.com/gagaltotal/tinta-cms-laravel-golang-starterkit/refs/heads/main/public/images/home.png)
+
+![Screen Capture](https://raw.githubusercontent.com/gagaltotal/tinta-cms-laravel-golang-starterkit/refs/heads/main/public/images/home-blog.png)
+
+![Screen Capture](https://raw.githubusercontent.com/gagaltotal/tinta-cms-laravel-golang-starterkit/refs/heads/main/public/images/login.png)
+
+![Screen Capture](https://raw.githubusercontent.com/gagaltotal/tinta-cms-laravel-golang-starterkit/refs/heads/main/public/images/dashboard.png)
+
+![Screen Capture](https://raw.githubusercontent.com/gagaltotal/tinta-cms-laravel-golang-starterkit/refs/heads/main/public/images/dashboard-profile.png)
+
+![Screen Capture](https://raw.githubusercontent.com/gagaltotal/tinta-cms-laravel-golang-starterkit/refs/heads/main/public/images/dashboard-pengaturan.png)
+
 ## Fitur
 
 ### Situs publik
